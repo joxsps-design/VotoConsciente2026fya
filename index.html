@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Voto Consciente 2026</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="bg">
+    <canvas id="dots"></canvas>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo-wrap" aria-hidden="true">
+          <!-- decorative flowers SVG -->
+          <svg class="flowers" width="120" height="60" viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#ff9ad1"/><stop offset="1" stop-color="#b68cff"/></linearGradient>
+              <linearGradient id="g2" x1="0" x2="1"><stop offset="0" stop-color="#b68cff"/><stop offset="1" stop-color="#5bd1ff"/></linearGradient>
+            </defs>
+            <g transform="translate(10,10)">
+              <circle cx="18" cy="30" r="14" fill="url(#g1)" opacity="0.95"/>
+              <circle cx="40" cy="18" r="10" fill="url(#g2)" opacity="0.95"/>
+              <circle cx="70" cy="32" r="12" fill="url(#g1)" opacity="0.95"/>
+              <path d="M100 40c10-18 40-18 58-6" stroke="url(#g2)" stroke-width="6" stroke-linecap="round" opacity="0.12"/>
+            </g>
+          </svg>
+        </div>
+        <div>
+          <h1 class="title">Voto Consciente 2026</h1>
+          <p class="subtitle">Información clara y útil para elecciones en Perú — infórmate, participa y decide.</p>
+        </div>
+      </div>
+
+      <nav class="topnav" aria-label="Navegación">
+        <a class="navlink active" href="#inicio">Inicio</a>
+        <a class="navlink" href="#elecciones">Elecciones</a>
+        <a class="navlink" href="#tips">Tips</a>
+        <a class="navlink" href="#errores">Errores</a>
+        <a class="navlink" href="#miembro">Miembro mesa</a>
+        <a class="navlink" href="#recursos">Recursos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="inicio" class="section section--large tone-a">
+      <div class="container">
+        <article class="panel">
+          <h2>Bienvenido</h2>
+          <p class="lead">Este espacio busca promover un voto consciente y responsable en las elecciones 2026 en Perú. Lee cada sección para encontrar información detallada, guías prácticas y recursos oficiales que te ayudarán a tomar decisiones informadas.</p>
+          <div class="two-col">
+            <div class="card">
+              <h3>Propósito del sitio</h3>
+              <p>Ofrecer orientación clara y accesible sobre el proceso electoral, roles en disputa, y buenas prácticas ciudadanas. Aprende a contrastar fuentes y a participar con responsabilidad.</p>
+            </div>
+            <div class="card">
+              <h3>Cómo usar el sitio</h3>
+              <ol>
+                <li>Usa la navegación superior para saltar entre secciones.</li>
+                <li>Lee las tarjetas, cada una tiene resumen y detalles.</li>
+                <li>Visita Recursos para consultar enlaces oficiales.</li>
+              </ol>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="elecciones" class="section tone-b">
+      <div class="container">
+        <article class="panel big">
+          <h2>Elecciones 2026</h2>
+          <p class="lead">Información esencial sobre cargos, calendario y recomendaciones para mantenerse informado.</p>
+          <div class="cards-grid">
+            <div class="card">
+              <h3>Contexto y calendario</h3>
+              <p>Elección de Presidente, Congreso y autoridades regionales/locales. Verifica plazos y fechas oficiales con la ONPE.</p>
+              <ul>
+                <li>Registro de candidatos y verificación.</li>
+                <li>Campañas y debates.</li>
+                <li>Jornadas de votación y posibles segundas vueltas.</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>Qué se elige</h3>
+              <p>Funciones del Presidente, Congreso y autoridades locales — cómo afectan políticas públicas.</p>
+            </div>
+            <div class="card">
+              <h3>Cómo informarse</h3>
+              <p>Revisa planes de gobierno, trayectorias y declaraciones. Contrasta con medios confiables y consulta fuentes primarias.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="tips" class="section tone-c compact">
+      <div class="container">
+        <article class="panel">
+          <h2>¿Por qué votar con responsabilidad?</h2>
+          <p class="lead">El voto no solo es un derecho: es una responsabilidad que decide el futuro de tu ciudad y tu región. Antes de elegir, revisa la hoja de vida de los candidatos, la transparencia de sus finanzas de campaña y si su partido practicó la democracia interna.</p>
+          
+          <h3>Estrategias para jóvenes</h3>
+          <ul>
+            <li>Debates permanentes: discute ideas y propuestas en tu aula.</li>
+            <li>Simulacros electorales: participa en procesos estudiantiles para practicar la toma de decisiones.</li>
+            <li>Informarse: crea el hábito de leer y contrastar fuentes antes de decidir.</li>
+          </ul>
+
+          <h3>5 razones para un voto responsable</h3>
+          <ol>
+            <li>Tu voto influye en políticas que afectan tu futuro.</li>
+            <li>Permite elegir representantes honestos y competentes.</li>
+            <li>Fortalece la democracia y la participación juvenil.</li>
+            <li>Contribuye a la transparencia y rendición de cuentas.</li>
+            <li>Inspira a otros a votar y participar.</li>
+          </ol>
+        </article>
+      </div>
+    </section>
+
+    <section id="errores" class="section tone-d">
+      <div class="container">
+        <article class="panel big">
+          <h2>Errores comunes</h2>
+          <div class="cards-grid">
+            <div class="card">
+              <h3>Errores al marcar</h3>
+              <p>Marcar más de una opción, o hacer marcas que invaliden la boleta. Revisa antes de depositarla.</p>
+            </div>
+            <div class="card">
+              <h3>Falta de información</h3>
+              <p>No informarse sobre candidatos o propuestas conduce a decisiones impulsivas.</p>
+            </div>
+            <div class="card">
+              <h3>Desinformación</h3>
+              <p>Evita difundir noticias sin verificar; contrasta varias fuentes.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="miembro" class="section tone-e compact">
+      <div class="container">
+        <article class="panel">
+          <h2>Guía miembro de mesa</h2>
+          <div class="two-col">
+            <div class="card">
+              <h3>Responsabilidades</h3>
+              <p>Atender electores, custodiar material, verificar identidad y registrar incidencias.</p>
+              <ol>
+                <li>Presentarse a tiempo.</li>
+                <li>Revisar material y formularios.</li>
+                <li>Registrar y reportar irregularidades.</li>
+              </ol>
+            </div>
+            <div class="card">
+              <h3>Recomendaciones</h3>
+              <ul>
+                <li>Familiarízate con el protocolo.</li>
+                <li>Mantén la calma ante conflictos.</li>
+                <li>Solicita apoyo a la autoridad si es necesario.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="recursos" class="section tone-f compact">
+      <div class="container">
+        <article class="panel single">
+          <h2>Recursos</h2>
+          <p class="lead">Lecturas y enlaces recomendados para ampliar tu criterio:</p>
+          <ul class="links-list">
+            <li><a href="https://universidadean.edu.co/noticias/conoce-5-razones-que-demuestran-la-importancia-de-ejercer-un-voto-responsable" target="_blank" rel="noopener">Universidad EAN — 5 razones para ejercer un voto responsable</a></li>
+            <li><a href="https://www.anahuac.mx/mexico/EscuelasyFacultades/responsabilidadsocial/noticias/3-estrategias-para-promover-el-voto-responsable-en-jovenes" target="_blank" rel="noopener">Universidad Anáhuac — 3 estrategias para promover el voto responsable en jóvenes</a></li>
+            <li><a href="https://www.gob.pe/institucion/onpe/noticias/538420-onpe-insta-a-electores-a-informarse-bien-para-emitir-un-voto-consciente-y-responsable" target="_blank" rel="noopener">ONPE — Infórmate para emitir un voto consciente</a></li>
+          </ul>
+          <p>Visita ONPE y JNE para información oficial y actualizada sobre fechas y procedimientos.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 — Voto Consciente. Material informativo. Diseño: Rediseño claro y animado.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
